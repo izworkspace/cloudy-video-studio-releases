@@ -1,0 +1,665 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "schemaVersion": 1,
+      "id": "kids-education-2d",
+      "name": "Kids Education 2D Visuals and Font",
+      "renderer": "chromium",
+      "dependencies": [],
+      "assets": [
+        {
+          "kind": "image",
+          "name": "Kids Elephant (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "animal",
+            "elephant",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Elephant/Color/elephant_color.svg"
+          },
+          "path": "assets/elephant_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Elephant/Color/elephant_color.svg",
+          "bytes": 43582,
+          "sha256": "71596b14632f19ef01c3e45efe852f12bbad88372c8b97c5452d197ad0f111ab"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Giraffe (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "animal",
+            "giraffe",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Giraffe/Color/giraffe_color.svg"
+          },
+          "path": "assets/giraffe_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Giraffe/Color/giraffe_color.svg",
+          "bytes": 34359,
+          "sha256": "cb16bf57b6f0cf722125d1deafa15746f9385e74697d8a422d335878596147f1"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Lion (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "animal",
+            "lion",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Lion/Color/lion_color.svg"
+          },
+          "path": "assets/lion_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Lion/Color/lion_color.svg",
+          "bytes": 41568,
+          "sha256": "2cf8e1b46f8611773d25888e25594c74b8af6dbfca030a6cb4650e5939d88638"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Monkey (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "animal",
+            "monkey",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Monkey/Color/monkey_color.svg"
+          },
+          "path": "assets/monkey_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Monkey/Color/monkey_color.svg",
+          "bytes": 49283,
+          "sha256": "9f717e2a7fcbafacdaaeb3fc306597412089154231e40015206bcd0b5915ed9f"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Koala (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "animal",
+            "koala",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Koala/Color/koala_color.svg"
+          },
+          "path": "assets/koala_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Koala/Color/koala_color.svg",
+          "bytes": 21564,
+          "sha256": "838eaf901042e162719f612f1aafb3773e8313125ebc06223cc477a169eb7d12"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Mango (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "fruit",
+            "mango",
+            "colors",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Mango/Color/mango_color.svg"
+          },
+          "path": "assets/mango_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Mango/Color/mango_color.svg",
+          "bytes": 4794,
+          "sha256": "eacf368ac0d767b21225ea4209eead9b96758e51be7cc12fee9981d35d8f8793"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Pineapple (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "fruit",
+            "pineapple",
+            "colors",
+            "counting"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pineapple/Color/pineapple_color.svg"
+          },
+          "path": "assets/pineapple_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Pineapple/Color/pineapple_color.svg",
+          "bytes": 13239,
+          "sha256": "ae9298b82f0edd24ea4f56b76380c5d7851e5f049be1280c33870bbc9dd3cf49"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Crayon (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "object",
+            "crayon",
+            "colors"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Crayon/Color/crayon_color.svg"
+          },
+          "path": "assets/crayon_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Crayon/Color/crayon_color.svg",
+          "bytes": 7034,
+          "sha256": "736bb6cbace0c8abb54c100b7ed70d471b78dfd89d5dd377a001d6921cda212d"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Artist Palette (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "object",
+            "palette",
+            "colors"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Artist%20palette/Color/artist_palette_color.svg"
+          },
+          "path": "assets/artist_palette_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Artist%20palette/Color/artist_palette_color.svg",
+          "bytes": 13884,
+          "sha256": "078b2287b45eb8f36fbc39c0caec6afd173922cfd16759d9d25638a938a67088"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Shape Circle (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "shape",
+            "circle",
+            "colors"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Red%20circle/Color/red_circle_color.svg"
+          },
+          "path": "assets/red_circle_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Red%20circle/Color/red_circle_color.svg",
+          "bytes": 2597,
+          "sha256": "9227285a00691889b5e5d6bc241db8708617660042e17cd1ca0766664b85904b"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Shape Square (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "shape",
+            "square",
+            "colors"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Blue%20square/Color/blue_square_color.svg"
+          },
+          "path": "assets/blue_square_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Blue%20square/Color/blue_square_color.svg",
+          "bytes": 2130,
+          "sha256": "d5150bdaa26e95c301cf78d463f70774a8ab72f0b0320bb1f4cfbf4ffd473550"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Shape Triangle (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "shape",
+            "triangle",
+            "colors"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Red%20triangle/Color/red_triangle_color.svg"
+          },
+          "path": "assets/red_triangle_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Red%20triangle/Color/red_triangle_color.svg",
+          "bytes": 2270,
+          "sha256": "159bece0c3541248d21474ea282a8ff2483c81f9184f158d1491590e4e6c914e"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Number 1 Badge (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "number",
+            "counting",
+            "one"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Keycap%201/Color/keycap_1_color.svg"
+          },
+          "path": "assets/keycap_1_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Keycap%201/Color/keycap_1_color.svg",
+          "bytes": 6044,
+          "sha256": "7ac7646a732fd7c47c359c7eac11d15ac88330d90c34457ffe41bbbbfd4b744e"
+        },
+        {
+          "kind": "image",
+          "name": "Watercolor Meadow Background (bart)",
+          "tags": [
+            "kids",
+            "environment",
+            "meadow",
+            "background"
+          ],
+          "license": {
+            "identifier": "CC0-1.0",
+            "reference": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attributionRequired": false,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "OpenGameArt (bart)",
+            "reference": "https://opengameart.org/content/meadow-background"
+          },
+          "path": "assets/meadow.jpg",
+          "url": "https://opengameart.org/sites/default/files/meadow.jpg",
+          "bytes": 89739,
+          "sha256": "5996f7066a6157036a19777a258fa07cc7a2a12107c929b01ec288ce96527c34"
+        },
+        {
+          "kind": "image",
+          "name": "Kids House With Garden (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "environment",
+            "garden",
+            "house"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/House%20with%20garden/Color/house_with_garden_color.svg"
+          },
+          "path": "assets/house_with_garden_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/House%20with%20garden/Color/house_with_garden_color.svg",
+          "bytes": 27728,
+          "sha256": "5951636e7d438e06674793679dc4c7817b90c1beea0f217a53f07fcccf7f27bc"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Science Rock (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "environment",
+            "nature",
+            "rock",
+            "science"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Rock/Color/rock_color.svg"
+          },
+          "path": "assets/rock_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Rock/Color/rock_color.svg",
+          "bytes": 10826,
+          "sha256": "9d510f11dcfe0d5d51b4925957b780160a1d13a607bfa10481b9266c66b2dd44"
+        },
+        {
+          "kind": "image",
+          "name": "Kids Science Seedling (Fluent Color SVG)",
+          "tags": [
+            "kids",
+            "environment",
+            "nature",
+            "plant",
+            "science"
+          ],
+          "license": {
+            "identifier": "MIT",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/LICENSE",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Microsoft Fluent Emoji (Microsoft Corporation)",
+            "reference": "https://github.com/microsoft/fluentui-emoji/blob/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Seedling/Color/seedling_color.svg"
+          },
+          "path": "assets/seedling_color.svg",
+          "url": "https://raw.githubusercontent.com/microsoft/fluentui-emoji/1ffb34c752ecf5d402f04cfb4b392c77f57c54bc/assets/Seedling/Color/seedling_color.svg",
+          "bytes": 11269,
+          "sha256": "0d45f7f42154c900500579fe1816dfd35776b7b5e843b15476c0b3f2dd7353ac"
+        },
+        {
+          "kind": "font",
+          "name": "Baloo 2 Rounded Display (Vietnamese)",
+          "tags": [
+            "kids",
+            "rounded",
+            "vietnamese",
+            "display"
+          ],
+          "license": {
+            "identifier": "OFL-1.1",
+            "reference": "https://github.com/google/fonts/blob/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/baloo2/OFL.txt",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "Google Fonts / Ek Type (The Baloo 2 Project Authors)",
+            "reference": "https://github.com/google/fonts/blob/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/baloo2/Baloo2%5Bwght%5D.ttf"
+          },
+          "path": "assets/Baloo2[wght].ttf",
+          "url": "https://raw.githubusercontent.com/google/fonts/38f49ace70adb7c6cfa5953562eba3fd59a01cb7/ofl/baloo2/Baloo2%5Bwght%5D.ttf",
+          "bytes": 683200,
+          "sha256": "d47a6852548059b1db49a1319d06d499d546c3fa2237cf9eee9c43c8abb025c2"
+        }
+      ],
+      "version": 1
+    },
+    {
+      "schemaVersion": 1,
+      "id": "kids-education-audio",
+      "name": "Kids Education Music and Sound Effects",
+      "renderer": "ffmpeg",
+      "dependencies": [],
+      "assets": [
+        {
+          "kind": "music",
+          "name": "Happy Clappy Loop (OwlishMedia)",
+          "tags": [
+            "kids",
+            "cheerful",
+            "loop",
+            "piano"
+          ],
+          "license": {
+            "identifier": "CC0-1.0",
+            "reference": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attributionRequired": false,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "OpenGameArt (OwlishMedia)",
+            "reference": "https://opengameart.org/content/happy-clappy-loop"
+          },
+          "path": "assets/HappyClappyLoop.wav",
+          "url": "https://opengameart.org/sites/default/files/HappyClappyLoop.wav",
+          "bytes": 6162894,
+          "sha256": "1ca66b4e4d41e14a4ccfcc3b758e061cf283b9d5e332c4ea8e00f94f4deb6554"
+        },
+        {
+          "kind": "music",
+          "name": "Happy Adventure Loop (TinyWorlds)",
+          "tags": [
+            "kids",
+            "upbeat",
+            "loop",
+            "playful"
+          ],
+          "license": {
+            "identifier": "CC0-1.0",
+            "reference": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attributionRequired": false,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "OpenGameArt (TinyWorlds)",
+            "reference": "https://opengameart.org/content/happy-adventure-loop"
+          },
+          "path": "assets/happy_adveture.mp3",
+          "url": "https://opengameart.org/sites/default/files/happy_adveture.mp3",
+          "bytes": 636925,
+          "sha256": "50aa6a32625fe8565403a0c8ceb772d7fb500b9267d0019eacfe0fc742b6c73d"
+        },
+        {
+          "kind": "sound",
+          "name": "Kids Item Pop 1 (cogitollc)",
+          "tags": [
+            "kids",
+            "pop",
+            "counting",
+            "tick"
+          ],
+          "license": {
+            "identifier": "CC0-1.0",
+            "reference": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attributionRequired": false,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "OpenGameArt (cogitollc)",
+            "reference": "https://opengameart.org/content/pop-sounds"
+          },
+          "path": "assets/pop1.ogg",
+          "url": "https://opengameart.org/sites/default/files/pop1.ogg",
+          "bytes": 6607,
+          "sha256": "a00ec6f278e2237d1b95dd0a53dfd2398ea44a7497794b38ab4b28602573d763"
+        },
+        {
+          "kind": "sound",
+          "name": "Kids Answer Reveal Chime (HaelDB)",
+          "tags": [
+            "kids",
+            "chime",
+            "reveal",
+            "success"
+          ],
+          "license": {
+            "identifier": "CC0-1.0",
+            "reference": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "attributionRequired": false,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "OpenGameArt (HaelDB)",
+            "reference": "https://opengameart.org/content/completion-sound"
+          },
+          "path": "assets/completetask_0.mp3",
+          "url": "https://opengameart.org/sites/default/files/completetask_0.mp3",
+          "bytes": 18180,
+          "sha256": "64598fb07a4fe6635ab3f5827515ea83a1b76d3b1afa4fc1d725ea7c8017c4ae"
+        }
+      ],
+      "version": 1
+    },
+    {
+      "schemaVersion": 1,
+      "id": "kids-education-3d",
+      "name": "Kids Education 3D Models",
+      "renderer": "three",
+      "dependencies": [],
+      "assets": [
+        {
+          "kind": "character",
+          "name": "Rigged Low-Poly Fox (Khronos Sample)",
+          "tags": [
+            "kids",
+            "animal",
+            "fox",
+            "rigged",
+            "glb"
+          ],
+          "license": {
+            "identifier": "CC-BY-4.0",
+            "reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/Fox/README.md",
+            "attributionRequired": true,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "KhronosGroup glTF-Sample-Assets (PixelMannen, tomkranis, AsoboStudio, scurest)",
+            "reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/Fox/glTF-Binary/Fox.glb"
+          },
+          "path": "assets/Fox.glb",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/Fox/glTF-Binary/Fox.glb",
+          "bytes": 162852,
+          "sha256": "d97044e701822bac5a62696459b27d7b375aada5de8574ed4362edbba94771f7"
+        },
+        {
+          "kind": "character",
+          "name": "3D Avocado Fruit Prop (Khronos Sample)",
+          "tags": [
+            "kids",
+            "fruit",
+            "avocado",
+            "static",
+            "glb"
+          ],
+          "license": {
+            "identifier": "CC0-1.0",
+            "reference": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "attributionRequired": false,
+            "commercialUse": true,
+            "redistribution": true,
+            "modification": true
+          },
+          "provenance": {
+            "source": "KhronosGroup glTF-Sample-Assets (Microsoft)",
+            "reference": "https://github.com/KhronosGroup/glTF-Sample-Assets/blob/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/Avocado/glTF-Binary/Avocado.glb"
+          },
+          "path": "assets/Avocado.glb",
+          "url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/e124e8d8d7330a5372bc2b4d00d39a4a9d7997ea/Models/Avocado/glTF-Binary/Avocado.glb",
+          "bytes": 8110040,
+          "sha256": "ccc9c3ce56423720b09399c2351537207cd5a65f859f9e6e2f30922762f3abd4"
+        }
+      ],
+      "version": 1
+    }
+  ]
+}
